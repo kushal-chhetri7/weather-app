@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WeatherApplication</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="current_weather">Current Weather</string>
+    <string name="forecast">Forecast</string>
+    <string name="weather_icon">Weather Icon</string>
+    <string name="humidity_icon">Humidity Icon</string>
+    <string name="wind_icon">Wind Icon</string>
+    <string name="show_forecast">Show Forecast</string>
+    <string name="five_day_forecast">5-Day Forecast (3-hour intervals)</string>
+    <string name="no_forecast_data">No forecast data available</string>
+    <string name="error_loading_forecast">Error loading forecast data</string>
+</resources>
